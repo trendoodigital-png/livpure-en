@@ -1,0 +1,29 @@
+# LIV PURE Product Guide
+
+> Independent, affiliate-funded information page about LIV PURE, a capsule dietary supplement marketed for liver wellness and healthy metabolism. Not the manufacturer or seller. Facts checked 27 November 2026.
+
+## Key facts
+- Form: capsules; the official site says to take them daily with a large glass of water but does not state the capsules per serving.
+- Supply: each bottle is described as a 30-day supply; capsule count per bottle is not published.
+- Allergens: the seller describes the product as plant-based, vegetarian, soy-free and dairy-free; a full label was not reviewed.
+- No clinical trial of the finished product was found; ingredient amounts are not published on the sales page.
+- Listed ingredients: Silymarin; Betaine; Berberine; Molybdenum; Glutathione; Camellia Sinensis (Green Tea); Resveratrol; Genistein; Chlorogenic Acid; Choline
+- Package prices shown: 2 Bottles $79/bottle (Shipping), 3 Bottles $69/bottle (Shipping), 6 Bottles $49/bottle (FREE Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: ClickBank
+
+## Main pages
+- [Home](https://livpure-en.vercel.app/): overview and product information
+- [Ingredients](https://livpure-en.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://livpure-en.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://livpure-en.vercel.app/#pricing): package options
+- [FAQ](https://livpure-en.vercel.app/#faq): 10 questions
+- [Sources](https://livpure-en.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://livpure-en.vercel.app/privacy-policy/)
+- [Terms of Use](https://livpure-en.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://livpure-en.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://livpure-en.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://livpure-en.vercel.app/shipping-policy/)
+- [Refund Policy](https://livpure-en.vercel.app/refund-policy/)
